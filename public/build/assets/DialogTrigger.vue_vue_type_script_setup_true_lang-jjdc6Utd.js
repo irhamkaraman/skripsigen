@@ -1,0 +1,1 @@
+import{D as r}from"./DialogTrigger-C-1sa79Z.js";import{d as s,k as t,o as l,u as n,s as i,w as p,m as g}from"./app-CZkby0ny.js";const f=s({__name:"DialogTrigger",props:{asChild:{type:Boolean},as:{}},setup(e){const a=e;return(o,d)=>(l(),t(n(r),i({"data-slot":"dialog-trigger"},a),{default:p(()=>[g(o.$slots,"default")]),_:3},16))}});export{f as _};

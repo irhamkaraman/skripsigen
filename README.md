@@ -1,4 +1,4 @@
-# SkripsiGen - AI-Powered Thesis Generator
+# SkripsiGen - AI-Powered Skripsi Generator
 
 <div align="center">
   <img src="public/img/heroSection.png" alt="SkripsiGen Hero Section" width="100%" style="border-radius: 10px; margin-bottom: 20px;">
@@ -293,16 +293,17 @@ chmod -R 775 bootstrap/cache
 ```
 
 ### 🤖 7. AI Configuration
-Tambahkan konfigurasi AI di file `.env`:
-```env
-# Replicate API Configuration
-REPLICATE_API_TOKEN=your_replicate_api_token
+Untuk mengkonfigurasi AI, Anda perlu:
 
-# AI Model Configuration
-AI_MODEL_ENDPOINT=your_model_endpoint
-AI_MAX_TOKENS=4096
-AI_TEMPERATURE=0.8
-```
+1. **Akses Aplikasi**: Buka https://skripsigen.irhamkaraman.my.id
+2. **Registrasi**: Daftar akun baru jika belum memiliki akun
+3. **Konfigurasi API Key**: 
+   - Login ke dashboard aplikasi
+   - Masuk ke halaman pengaturan
+   - Tempelkan API Key Replicate Anda
+   - Simpan konfigurasi
+
+> **Catatan**: API Key tidak dikonfigurasi melalui file `.env`, melainkan melalui interface web aplikasi untuk keamanan yang lebih baik.
 
 ### 🏗️ 8. Build Assets
 ```bash
